@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Europa Elegante — Em Breve</title>
+  <link rel="shortcut icon" href="europa.ico.ico" type="image/x-icon">
+  <style>
+ 
+    
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Times New Roman', Times, serif;
+      background: radial-gradient(circle at 10% 20%, rgba(75,46,131,0.06) 0%, transparent 20%),
+                  linear-gradient(180deg,var(--bg-1) 0%, var(--bg-2) 100%);
+      color:var(--accent);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:2rem;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .card{
+      width:min(880px, 94vw);
+      background: rgba(255,255,255,0.7);
+      border-radius:18px;
+      padding:3.5rem 2.5rem;
+      box-shadow: 0 10px 30px rgba(18,18,18,0.08);
+      position:relative;
+      overflow:hidden;
+      border:1px solid rgba(75,46,131,0.06);
+    }
+
+    .card::before{
+      content:"";
+      position:absolute;
+      right:-10%;
+      top:-10%;
+      width:60%;
+      height:140%;
+     
+      background-size:contain;
+      background-repeat:no-repeat;
+      transform:rotate(-12deg);
+      opacity:0.9;
+      pointer-events:none;
+    }
+
+    .center{
+      text-align:center;
+      position:relative;
+      z-index:2;
+    }
+
+    .brand{
+      letter-spacing:0.06em;
+      color:var(--muted);
+      text-transform:uppercase;
+      font-size:0.85rem;
+      margin-bottom:1rem;
+    }
+
+    h1{
+      margin:0;
+      font-size:4.2rem;
+      line-height:0.9;
+      color:var(--accent);
+      font-weight:bold;
+    }
+
+    p.lead{
+      margin-top:1rem;
+      color:var(--muted);
+      font-size:1rem;
+    }
+
+    .decor{
+      height:1px;
+      width:140px;
+      background: linear-gradient(90deg, transparent, rgba(75,46,131,0.12), transparent);
+      margin:2rem auto 1.5rem;
+      border-radius:2px;
+    }
+
+    .footer-note{
+      margin-top:2rem;
+      font-size:0.9rem;
+      color:var(--muted);
+    }
+
+    @media (max-width:520px){
+      h1{font-size:2.4rem}
+      .card{padding:2rem}
+    }
+
+    .grain{
+      position:absolute;
+      inset:0;
+      background-image: radial-gradient(circle, rgba(0,0,0,0.01) 1px, transparent 1px);
+      background-size:6px 6px;
+      opacity:0.6;
+      pointer-events:none;
+    }
+
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="center">
+      <div class="brand">Europa • Elegante</div>
+      <h1 id="title">em breve</h1>
+      <div class="decor" aria-hidden="true"></div>
+      <p class="lead">Estamos preparando algo inspirador — uma visita guiada pela elegância da Europa. Em breve teremos novidades.</p>
+    </div>
+  </main>
+</body>
+</html>
